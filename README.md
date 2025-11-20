@@ -17,3 +17,6 @@ Features
 - Power Query  
 - DAX  
 - Excel/CSV Dataset
+
+  Dashboard Preview
+  https://github.com/Anusha19git/BlinkitGroceryData/blob/main/dashboard_preview.png
